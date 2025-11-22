@@ -14,7 +14,7 @@ Welcome to the dotpush wiki.
 
 ### Links
 
-- [README.md](https://github.com/woterr/dotpush/blob/main/README.md)\
-- [Installation](https://github.com/woterr/dotpush/wiki/Installation)\
-- [Usage](https://github.com/woterr/dotpush/wiki/Usage)\
+- [README.md](https://github.com/woterr/dotpush/blob/main/README.md)
+- [Installation](https://github.com/woterr/dotpush/wiki/Installation)
+- [Usage](https://github.com/woterr/dotpush/wiki/Usage)
 - [Developer Environment and Contributing to DotPush](https://github.com/woterr/dotpush/wiki/Developer-Environment)
