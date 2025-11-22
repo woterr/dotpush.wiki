@@ -9,5 +9,7 @@ Welcome to the dotpush wiki.
 - Autopush and backup feature that runs hourly.
 - Preserve symlinks and file metadata.
 
-### Supported platforms;
+### Supported platforms:
+- Arch Linux (AUR)
+
 ### Links;
