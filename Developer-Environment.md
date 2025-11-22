@@ -75,4 +75,5 @@ When contributing:
 
 >[!WARNING]
 > `makepkg -si` will fail inside virtual environment.\
-> Reason: When inside .venv, makepkg accidentally uses that Python instead of system /usr/bin/python, which breaks the build (build / installer / setuptools might be missing).
+> **Reason**: When inside `.venv`, `makepkg` accidentally uses that Python instead of system `/usr/bin/python`, which breaks the build (build / installer / setuptools might be missing).\
+> Always use `makepkg -si` **OUTSIDE** your virtual environment.
