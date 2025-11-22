@@ -73,3 +73,6 @@ When contributing:
 - Add tests for new features
 - Format code before submitting
 
+>[!WARNING]
+> `makepkg -si` will fail inside virtual environment.\
+> Reason: When inside .venv, makepkg accidentally uses that Python instead of system /usr/bin/python, which breaks the build (build / installer / setuptools might be missing).
