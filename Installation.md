@@ -14,7 +14,7 @@ dotpush init
 
 >[!NOTE]
 > On fresh arch installs, if `NoKeyringError` occurs, please install a recommended Linux Secret Service backend.
-```
+> ```
 # Recommended (KDE / GNOME / Hyprland supported)
 sudo pacman -S libsecret gnome-keyring
 
