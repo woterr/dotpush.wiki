@@ -27,7 +27,7 @@ You’re ready to develop.
 ```
 pytest -v
 ```
-*(Add more tests gradually — don’t wait till the end.)*
+*(Add more tests gradually, don’t wait till the end.)*
 
 ## Docstrings
 
