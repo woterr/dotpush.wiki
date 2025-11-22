@@ -1,3 +1,32 @@
-### From AUR (yay & paru)
+## From AUR (yay & paru)
 
-### Manual
+```
+yay -S dotpush
+```
+
+### Initialize dotpush
+
+```
+dotpush init
+```
+
+(Run `dotpush init github` for GitHub integration)
+
+>[!NOTE]
+> On fresh arch installs, if `NoKeyringError` occurs, please install a recommended Linux Secret Service backend
+
+## Manual installation:
+1. Clone repository:
+```
+git clone https://github.com/woterr/dotpush.git
+cd dotpush
+```
+2. Build package
+```
+makepkg -si
+```
+3. Verify installation:
+```
+dotpush --help
+```
+
