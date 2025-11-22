@@ -12,4 +12,8 @@ Welcome to the dotpush wiki.
 ### Supported platforms:
 - Arch Linux (AUR)
 
-### Links;
+### Links
+
+[Developer environment](https://github.com/woterr/dotpush/wiki/Developer-Environment)
+https://github.com/woterr/dotpush/wiki/Installation
+https://github.com/woterr/dotpush/wiki/Usage
