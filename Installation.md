@@ -20,7 +20,7 @@ sudo pacman -S libsecret gnome-keyring
 
 # Fallback (less secure, but works everywhere — i3, sway, tty, servers)
 pip install keyrings.alt
-```
+> ```
 
 ## Manual installation:
 1. Clone repository:
