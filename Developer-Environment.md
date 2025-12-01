@@ -127,7 +127,11 @@ sha256sums=('PASTE_YOUR_HASH_HERE')
 makepkg -si
 ```
 
-8. Verify from AUR:
+8. AUR Release:
+
+Update the version in /aur/dotpush fork: `.SRCINFO` and `PKGBUILD` and Push
+
+Verify:
 ```
 yay -S dotpush
 ```
