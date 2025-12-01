@@ -77,3 +77,57 @@ When contributing:
 > `makepkg -si` will fail inside virtual environment.\
 > **Reason**: When inside `.venv`, `makepkg` accidentally uses that Python instead of system `/usr/bin/python`, which breaks the build (build / installer / setuptools might be missing).\
 > Always use `makepkg -si` **OUTSIDE** your virtual environment.
+
+## Publishing a new version (For code-owner)
+
+1. Update Version:
+- `PKGBUILD`: `pkgver`
+- `pyproject.toml`: `version`
+- `setup.py`: `version`
+
+2. Commit Version bump:
+```bash
+git add pyproject.toml
+git commit -m "Bump version to v1.1.1"
+```
+
+3. Build Python package:
+
+Make sure you're **NOT in venv**:
+```
+deactivate 2>/dev/null || true
+```
+
+Build:
+```
+/usr/bin/python -m build
+```
+
+You'll get:
+```
+dist/dotpush-<ver>.tar.gz <--- Release version
+dist/dotpush-<ver>-py3-none-any.whl
+```
+
+4. Generate SHA256 for AUR
+
+```
+sha256sum dist/dotpush-<ver>.tar.gz
+```
+
+5. Update `PKGBUILD`:
+```
+sha256sums=('PASTE_YOUR_HASH_HERE')
+```
+
+6. Draft New Release on GitHub and Upload `dist/dotpush-<ver>.tar.gz` & `dist/dotpush-<ver>-py3-none-any.whl` 
+
+7. Test Release locally:
+```
+makepkg -si
+```
+
+8. Verify from AUR:
+```
+yay -S dotpush
+```
